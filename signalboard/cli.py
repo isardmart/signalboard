@@ -1,13 +1,14 @@
 """python -m signalboard.cli SIGNALS.json [--today YYYY-MM-DD] [--labels LABELS.json]"""
 
 import argparse
-import json
 import os
 from datetime import date
 from pathlib import Path
 
+from pydantic import TypeAdapter
+
 from .classify import classify
-from .models import Classifications, Signal, Theme
+from .models import Classifications, Signals, Theme
 from .ranking import rank
 
 
@@ -28,9 +29,9 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--labels", type=Path, help="use saved classifications instead of the model")
     args = parser.parse_args(argv)
 
-    signals = [Signal.model_validate(row) for row in json.loads(args.signals.read_text())]
+    signals = TypeAdapter(Signals).validate_json(args.signals.read_text(encoding="utf-8-sig"))
     if args.labels:
-        labels = Classifications.model_validate_json(args.labels.read_text()).items
+        labels = Classifications.model_validate_json(args.labels.read_text(encoding="utf-8-sig")).items
     elif os.getenv("ANTHROPIC_API_KEY"):
         labels = classify(signals)
     else:

@@ -7,16 +7,14 @@ from fastapi import FastAPI, HTTPException
 from pydantic_ai.exceptions import AgentRunError
 
 from .classify import classify
-from .models import Signal, Theme
+from .models import Signals, Theme
 from .ranking import rank
 
 app = FastAPI(title="signalboard")
 
 
 @app.post("/roadmap")
-def roadmap(signals: list[Signal]) -> list[Theme]:
-    if len({s.id for s in signals}) != len(signals):
-        raise HTTPException(422, "Signal ids must be unique")
+def roadmap(signals: Signals) -> list[Theme]:
     if len(signals) > 500:
         raise HTTPException(422, "Send at most 500 signals per request")
     if not os.getenv("ANTHROPIC_API_KEY"):

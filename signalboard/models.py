@@ -1,9 +1,9 @@
 """Signals in, classifications from the model, ranked themes out."""
 
 from datetime import date
-from typing import Literal
+from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import AfterValidator, BaseModel, ConfigDict, Field
 
 
 class Signal(BaseModel):
@@ -13,6 +13,15 @@ class Signal(BaseModel):
     arr: float = Field(ge=0, description="Annual revenue of the account")
     day: date
     text: str
+
+
+def _unique_ids(signals: list[Signal]) -> list[Signal]:
+    if len({s.id for s in signals}) != len(signals):
+        raise ValueError("Signal ids must be unique")
+    return signals
+
+
+Signals = Annotated[list[Signal], AfterValidator(_unique_ids)]
 
 
 class Classification(BaseModel):

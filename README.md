@@ -78,7 +78,7 @@ python -m signalboard.cli samples/signals.json
 | `--labels FILE` | Use saved classifications instead of calling the model |
 | `--today YYYY-MM-DD` | Date used to measure recency (default: today) |
 
-On Windows, if your signal files contain accents or other non-ASCII text, set `$env:PYTHONUTF8 = "1"` first.
+Signal and label files are read as UTF-8.
 
 ## Input format
 
