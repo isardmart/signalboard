@@ -123,3 +123,7 @@ Errors: `422` invalid or duplicated ids, or more than 500 signals; `503` no API 
 - The score is a conversation starter for a roadmap, not the roadmap. It knows nothing about effort.
 - Grouping is the model's judgement; check the evidence of the themes you act on.
 - There is no authentication or rate limiting on the API.
+
+## License
+
+[MIT](LICENSE)
