@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "signal_id": "s1",
+      "theme": "export-drops-filters",
+      "kind": "friction",
+      "severity": 2
+    },
+    {
+      "signal_id": "s2",
+      "theme": "export-drops-filters",
+      "kind": "bug",
+      "severity": 2
+    },
+    {
+      "signal_id": "s3",
+      "theme": "export-drops-filters",
+      "kind": "bug",
+      "severity": 2
+    },
+    {
+      "signal_id": "s4",
+      "theme": "sso",
+      "kind": "missing",
+      "severity": 3
+    },
+    {
+      "signal_id": "s5",
+      "theme": "import-mapping",
+      "kind": "friction",
+      "severity": 2
+    },
+    {
+      "signal_id": "s6",
+      "theme": "import-mapping",
+      "kind": "friction",
+      "severity": 2
+    },
+    {
+      "signal_id": "s7",
+      "theme": "dark-mode",
+      "kind": "missing",
+      "severity": 1
+    },
+    {
+      "signal_id": "s8",
+      "theme": "search",
+      "kind": "praise",
+      "severity": 1
+    }
+  ]
+}

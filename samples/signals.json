@@ -1,0 +1,66 @@
+[
+  {
+    "id": "s1",
+    "source": "call",
+    "account": "Orion",
+    "arr": 48000,
+    "day": "2026-12-15",
+    "text": "We rebuild the monthly report by hand because export loses the filters."
+  },
+  {
+    "id": "s2",
+    "source": "ticket",
+    "account": "Orion",
+    "arr": 48000,
+    "day": "2026-12-18",
+    "text": "CSV export ignores my date filter."
+  },
+  {
+    "id": "s3",
+    "source": "ticket",
+    "account": "Kite",
+    "arr": 6000,
+    "day": "2026-12-10",
+    "text": "Export gives me every row, not what I filtered."
+  },
+  {
+    "id": "s4",
+    "source": "sales",
+    "account": "Meridian",
+    "arr": 90000,
+    "day": "2026-12-12",
+    "text": "We cannot sign without single sign-on."
+  },
+  {
+    "id": "s5",
+    "source": "analytics",
+    "account": "Kite",
+    "arr": 6000,
+    "day": "2026-12-20",
+    "text": "62% of users who open the import wizard leave at column mapping."
+  },
+  {
+    "id": "s6",
+    "source": "call",
+    "account": "Lumen",
+    "arr": 15000,
+    "day": "2026-11-02",
+    "text": "Mapping columns on import took us a whole afternoon."
+  },
+  {
+    "id": "s7",
+    "source": "ticket",
+    "account": "Lumen",
+    "arr": 15000,
+    "day": "2026-12-01",
+    "text": "A dark theme would be nice."
+  },
+  {
+    "id": "s8",
+    "source": "call",
+    "account": "Orion",
+    "arr": 48000,
+    "day": "2026-12-19",
+    "text": "The new search is great."
+  }
+]
